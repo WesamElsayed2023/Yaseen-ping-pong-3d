@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>بينج بونج 3D</title>
+<meta name="description" content="لعبة تنس طاولة ثلاثية الأبعاد بفيزياء دوران حقيقية ومسيرة وبطولات وتخصيص للمضرب.">
+<meta name="theme-color" content="#0a1120">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="بينج بونج 3D">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icons/icon-180.png">
+<style>#splash{position:fixed;inset:0;z-index:99;display:grid;place-content:center;justify-items:center;gap:14px;background:#0a1120;color:#fff;font:700 18px "Segoe UI",system-ui,sans-serif;transition:opacity .5s}#splash b{font-size:clamp(24px,6vw,44px);}#splash i{width:22px;height:22px;border-radius:50%;background:#ff8a2b;animation:sb .5s infinite alternate ease-in}@keyframes sb{from{transform:translateY(-34px)}}</style>
+</head>
+<body>
+<canvas id="gl" aria-label="3D game view"></canvas>
+<div id="ui"></div>
+<div id="hud" hidden></div>
+<div id="modal"></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="splash"><i></i><b>بطولة البينج بونج 3D</b><span>جارٍ التجهيز…</span></div>
+<noscript>تحتاج هذه اللعبة إلى JavaScript.</noscript>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
