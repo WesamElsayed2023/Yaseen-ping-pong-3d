@@ -2,6 +2,8 @@
 
 A 3D table tennis game that runs in the browser on computers, tablets and phones, and can be installed as an app that works offline. Built with Three.js and plain JavaScript modules. The player is your own **Yassin** character; the venues, surfaces, sounds and music are generated in code, so there are no other art files.
 
+**Play it:** https://wesamelsayed2023.github.io/Yaseen-ping-pong-3d/ (published automatically from `main`)
+
 **Language:** Arabic by default, English in Settings > Language.
 
 **Look and feel:** opponents share the realistic body with their own sculpted faces, hair, skin and outfits. Venues use surfaces with real relief (wood, brick, vinyl, concrete, grass), true reflections and film-style colour. A flag reading **ياسين وسام** waves behind the opponent in every venue.

@@ -22,6 +22,7 @@
 - [ ] Online multiplayer and leaderboards
 
 ## Release
-- [ ] Host on HTTPS and confirm installation
+- [x] Host on HTTPS (GitHub Pages)
+- [ ] Confirm installation on a phone
 - [ ] Native wrappers, if app stores are wanted
 - [ ] Translations
